@@ -3,7 +3,7 @@ revision = 3
 requires-python = ">=3.13"
 
 [options]
-exclude-newer = "2026-10-28T14:01:56.354428Z"
+exclude-newer = "2026-11-18T18:32:28.461232Z"
 exclude-newer-span = "P1W"
 
 [[package]]
@@ -422,7 +422,7 @@ wheels = [
 [[package]]
 name = "reccy"
 version = "0.2.0"
-source = { git = "ssh://git@github.com/rec/reccy.git?branch=main#b44b643832ce02ed16154c6e728bdfd0f0277c9d" }
+source = { git = "ssh://git@github.com/rec/reccy.git?branch=main#0b62e26c5deb7236dbbf8b4b5ff88f4a8ab4479a" }
 dependencies = [
     { name = "pint" },
     { name = "pydantic" },
