@@ -142,7 +142,10 @@ finally:
 
 `DeviceDict`, `device_key()`, and `STABLE_DEVICE_ID_FIELDS` are defined in
 `dvice.device`. The key helper prefers a supplied persistent ID but falls back to
-a display name, which is not guaranteed unique. threa supplies the inherited
+a display name, which is not guaranteed unique. Pass the complete, unfiltered
+`sounddevice.query_devices()` list and the selected key to `input_device_index()`
+in the capture process just before opening a stream. Missing or ambiguous
+inputs raise `ValueError`. threa supplies the inherited
 thread API. Release/version policy is unchanged; this checkout's lockfile is not
 a downstream application's dependency pin.
 
