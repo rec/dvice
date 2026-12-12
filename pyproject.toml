@@ -18,7 +18,7 @@ dev = [
     "ruff>=0.17.6",
     "ty>=1.0.0",
     "pyupgrade",
-    "reccy",
+    "reccy>=0.3.0",
 ]
 
 [build-system]
@@ -36,4 +36,4 @@ pythonpath = ["."]
 testpaths = ["test"]
 
 [tool.uv.sources]
-reccy = { git = "ssh://git@github.com/rec/reccy.git", branch = "main" }
+reccy = { git = "ssh://git@github.com/rec/reccy.git",  tag = "v0.3.0"}
