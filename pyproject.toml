@@ -19,6 +19,7 @@ dev = [
     "ty>=1.0.0",
     "pyupgrade",
     "reccy>=0.3.0",
+    "pytest-xdist>=3.8.0",
 ]
 
 [build-system]
