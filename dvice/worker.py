@@ -16,7 +16,7 @@ class QueryWorker(BaseModel, frozen=True):
 
 
 def main() -> None:
-    args = tyro.cli(QueryWorker)
+    args = tyro.cli(QueryWorker, prog='python -m dvice.worker')
     if args.watch_parent:
         threading.Thread(
             target=_exit_when_parent_closes, daemon=True, name='ParentLifeline'

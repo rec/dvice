@@ -22,7 +22,7 @@ class Benchmark(BaseModel, frozen=True):
 
 
 def main() -> None:
-    args = tyro.cli(Benchmark)
+    args = tyro.cli(Benchmark, prog='discovery_benchmark.py')
     started = time.perf_counter()
     import sounddevice
 
