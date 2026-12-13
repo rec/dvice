@@ -1,7 +1,17 @@
+from importlib.util import module_from_spec, spec_from_file_location
+from pathlib import Path
+
 import pytest
 
 from dvice.health import DiscoveryHealth, DiscoveryStatus
-from scripts import discovery_benchmark
+
+spec = spec_from_file_location(
+    'discovery_benchmark',
+    Path(__file__).resolve().parents[1] / 'scripts/discovery_benchmark.py',
+)
+assert spec is not None and spec.loader is not None
+discovery_benchmark = module_from_spec(spec)
+spec.loader.exec_module(discovery_benchmark)
 
 
 @pytest.mark.parametrize('helper_cpu', [0.4, None])
